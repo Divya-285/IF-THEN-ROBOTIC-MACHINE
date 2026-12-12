@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <!-- Top button -->
+  <circle cx="38" cy="14" r="3.5" fill="#fb7185"/>
+  <!-- Cap dome -->
+  <path d="M18 37 C18 22 27 15 38 15 C49 15 58 22 58 37 Z" fill="#f47272"/>
+  <!-- Highlight -->
+  <path d="M24 33 C25 23 31 18 38 18" stroke="#fda4af" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Visor brim -->
+  <path d="M14 37 C26 33 56 32 68 38 C69 41 64 43 56 43 C42 43 24 41 14 37 Z" fill="#e15353"/>
+</svg>

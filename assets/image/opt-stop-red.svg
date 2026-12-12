@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <!-- Red person -->
+  <circle cx="42" cy="14" r="4.5" fill="#ef4444"/>
+  <path d="M41 20 L38 33 M40 22 L30 28 M41 22 L51 24 M38 33 L31 46 M39 33 L46 42 L52 46" stroke="#ef4444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

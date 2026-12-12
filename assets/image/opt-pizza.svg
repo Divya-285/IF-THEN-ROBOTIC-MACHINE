@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <!-- Pizza slice triangle pointing down -->
+  <polygon points="22,12 58,12 40,51" fill="#eab308"/>
+  <!-- Crust -->
+  <path d="M20 11 Q40 6 60 11 L58 17 Q40 13 22 17 Z" fill="#ca8a04"/>
+  <!-- Pepperoni -->
+  <circle cx="34" cy="24" r="3.5" fill="#ef4444"/>
+  <circle cx="46" cy="23" r="3.2" fill="#ef4444"/>
+  <circle cx="40" cy="35" r="3.4" fill="#ef4444"/>
+</svg>

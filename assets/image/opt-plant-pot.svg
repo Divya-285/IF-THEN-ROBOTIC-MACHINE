@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <!-- Drooping leaves -->
+  <path d="M40 28 C32 22 25 14 19 20 C16 23 22 28 29 29" fill="#0ea5e9"/>
+  <path d="M40 28 C48 22 55 14 61 20 C64 23 58 28 51 29" fill="#0ea5e9"/>
+  <!-- Pot rim -->
+  <rect x="24" y="28" width="32" height="6" rx="2" fill="#ea580c"/>
+  <!-- Pot body -->
+  <polygon points="27,34 53,34 49,50 31,50" fill="#f97316"/>
+</svg>
