@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <!-- Bowl rim / interior -->
+  <ellipse cx="40" cy="21" rx="21" ry="6" fill="#0284c7"/>
+  <ellipse cx="40" cy="22" rx="18" ry="4.5" fill="#bae6fd"/>
+  <!-- Bowl body -->
+  <path d="M19 21 C19 38 27 46 40 46 C53 46 61 38 61 21 Z" fill="#38bdf8"/>
+  <!-- Base foot -->
+  <rect x="30" y="45" width="20" height="4" rx="2" fill="#0ea5e9"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" fill="none">
+  <!-- Connector lines -->
+  <path d="M32 14V20M32 20H16V26M32 20H48V26" stroke="#4a2c5a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Top diamond/node -->
+  <polygon points="32,4 40,10 32,16 24,10" fill="#e9d5ff" stroke="#4a2c5a" stroke-width="2"/>
+  <!-- Left circle (check) -->
+  <circle cx="16" cy="30" r="6" fill="#d8b4fe" stroke="#4a2c5a" stroke-width="2"/>
+  <path d="M13.5 30L15.2 31.8L18.8 28" stroke="#4a2c5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right circle (cross) -->
+  <circle cx="48" cy="30" r="6" fill="#d8b4fe" stroke="#4a2c5a" stroke-width="2"/>
+  <path d="M45.8 27.8L50.2 32.2M50.2 27.8L45.8 32.2" stroke="#4a2c5a" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

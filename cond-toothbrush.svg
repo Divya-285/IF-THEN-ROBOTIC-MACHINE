@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Foam / toothpaste drops -->
+  <rect x="26" y="22" width="12" height="6" rx="3" fill="#e2e8f0"/>
+  <circle cx="32" cy="18" r="2.5" fill="#93c5fd"/>
+  <rect x="26" y="34" width="9" height="4" rx="2" fill="#94a3b8"/>
+  <!-- Diagonal toothbrush handle -->
+  <g transform="rotate(-35 45 48)">
+    <rect x="24" y="44" width="38" height="7" rx="3.5" fill="#34d399"/>
+    <rect x="24" y="36" width="13" height="8" rx="2" fill="#cbd5e1"/>
+  </g>
+</svg>

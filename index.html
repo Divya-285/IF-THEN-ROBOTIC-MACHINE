@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tarcin Robotics If-Then Machine interactive logic lab and Robot Picture Puzzle.">
+  <title>If-Then Machine | Tarcin Robotics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-tools.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- VIEW 1: Launcher Card Screen (Screenshot 1) -->
+  <section id="cardView" class="view view-card active" aria-label="If-Then Machine Lab Card">
+    <div id="launchCard" class="lab-card" role="button" tabindex="0" aria-label="Open If-Then Machine Lab">
+      <div class="lab-card-top">
+        <img src="assets/images/hero-machine.jpg" alt="If-Then Machine and Robot Illustration" class="lab-card-hero">
+      </div>
+      <div class="lab-card-badge" aria-hidden="true">
+        <img src="assets/images/icon-lightbulb-check.svg" alt="">
+      </div>
+      <div class="lab-card-bottom">
+        <h1 class="lab-serif-title">If-Then Machine</h1>
+        <p class="lab-subtitle-pill">Learn IF-THEN logic with fun decisions!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: Splash / Intro Screen (Screenshot 2) -->
+  <section id="splashView" class="view view-splash" aria-label="If-Then Machine Intro" role="button" tabindex="0">
+    <!-- Torn dark purple top-right corner with tools icon -->
+    <div class="splash-corner" aria-hidden="true">
+      <svg class="splash-torn-bg" viewBox="0 0 180 240" preserveAspectRatio="none">
+        <path d="M22,0 L180,0 L180,235 L168,225 L163,212 L151,208 L145,193 L132,188 L126,174 L114,170 L108,154 L94,148 L88,132 L76,127 L69,110 L57,104 L51,87 L39,80 L34,63 L24,55 L22,38 L13,26 L18,12 Z" fill="#e2ddf2"/>
+        <path d="M28,0 L180,0 L180,224 L170,214 L165,201 L153,197 L147,182 L135,177 L129,163 L117,159 L111,143 L97,137 L91,121 L79,116 L72,100 L61,94 L55,77 L43,70 L38,54 L28,46 L26,30 L18,18 Z" fill="#463775"/>
+      </svg>
+      <img src="assets/images/logo-tools.svg" alt="" class="splash-corner-logo">
+    </div>
+
+    <div class="splash-content">
+      <div class="splash-art-col">
+        <img src="assets/images/hero-machine.jpg" alt="If-Then Machine and Robot" class="splash-hero-img">
+      </div>
+      <div class="splash-text-col">
+        <div class="splash-flow-badge" aria-hidden="true">
+          <img src="assets/images/icon-flowchart.svg" alt="">
+        </div>
+        <h2 class="lab-serif-title splash-title">If-Then Machine</h2>
+        <p class="lab-subtitle-pill splash-pill">Learn IF-THEN logic with fun decisions!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: Main Interactive Game Screen (Screenshots 3-10, 12) -->
+  <section id="gameView" class="view view-game" aria-label="If-Then Machine Interactive Lab">
+    <!-- Top Navigation / Status Header -->
+    <header class="game-header">
+      <div class="header-left" id="btnHome" role="button" tabindex="0" title="Return to Lab Card">
+        <img src="assets/images/logo-tools.svg" alt="If-Then Machine Logo" class="header-logo">
+        <span class="header-title">If-Then Machine</span>
+      </div>
+
+      <div class="header-stats">
+        <div class="stat-box" aria-label="Remaining Time">
+          <span class="stat-label">TIMING</span>
+          <div class="stat-value">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <polyline points="12 7 12 12 15 14"/>
+            </svg>
+            <span id="timerDisplay">05:00</span>
+          </div>
+        </div>
+
+        <div class="stat-box" aria-label="Current Score">
+          <span class="stat-label">SCORE</span>
+          <div class="stat-value">
+            <svg class="stat-icon stat-star" viewBox="0 0 24 24" fill="#f5b91a" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span id="scoreDisplay">100</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="btnSound" class="icon-btn" aria-label="Toggle Sound" title="Toggle Sound">
+          <svg id="iconSoundOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+          <svg id="iconSoundOff" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
+        </button>
+
+        <button type="button" id="btnReset" class="icon-btn" aria-label="Restart Lab" title="Restart Lab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+            <polyline points="3 3 3 8 8 8"/>
+          </svg>
+        </button>
+
+        <button type="button" id="btnFullscreen" class="icon-btn" aria-label="Toggle Fullscreen" title="Toggle Fullscreen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+          </svg>
+        </button>
+
+        <button type="button" id="btnHelp" class="icon-btn" aria-label="How to Play" title="How to Play">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Interactive Stage -->
+    <main class="game-stage">
+      <div class="stage-inner">
+        <div class="stage-columns">
+          <!-- Left: Scenario Monitor -->
+          <div class="monitor-box" aria-live="polite">
+            <div class="monitor-screen">
+              <div class="monitor-icon-wrap">
+                <img id="conditionImg" src="assets/images/cond-sunny.svg" alt="" class="monitor-icon">
+              </div>
+              <p id="conditionText" class="monitor-text">Milo is going outside and it's Sunny!</p>
+            </div>
+          </div>
+
+          <!-- Center: IF-THEN Logic Pill + Robot -->
+          <div class="center-column">
+            <div class="logic-pill">
+              <span class="logic-if">IF</span>
+              <img id="miniConditionImg" src="assets/images/cond-sunny.svg" alt="" class="logic-mini-icon">
+              <span class="logic-arrow" aria-hidden="true">&#8594;</span>
+              <span class="logic-then">THEN</span>
+              <div id="dropZone" class="logic-drop-slot" aria-label="Drop or select THEN action">
+                <span class="drop-question">?</span>
+              </div>
+            </div>
+
+            <div class="robot-wrap">
+              <img id="robotImg" src="assets/images/robot-wait.svg" alt="Helper Robot" class="robot-sprite">
+            </div>
+          </div>
+
+          <!-- Right: Choice Cards -->
+          <div id="optionsContainer" class="options-column" role="group" aria-label="THEN Action Choices">
+            <!-- Choice cards injected cleanly by script.js -->
+          </div>
+        </div>
+
+        <!-- Bottom Platform Shelf -->
+        <div class="stage-platform" aria-hidden="true"></div>
+      </div>
+    </main>
+
+    <!-- MODAL 1: Time is Over! (Screenshot 11) -->
+    <div id="timeoutModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="timeoutHeading">
+      <div class="result-card">
+        <img src="assets/images/modal-alarm.svg" alt="Alarm Clock" class="modal-hero-icon alarm-icon">
+        <h2 id="timeoutHeading" class="modal-heading">Time is Over!</h2>
+        <p class="modal-desc">
+          The time limit has expired. Please complete all levels before time runs out to finish the lab!
+        </p>
+
+        <div class="modal-stat-panel timeout-panel">
+          <div class="modal-stat-half">
+            <div class="circle-badge badge-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15 14"/>
+              </svg>
+            </div>
+            <div class="modal-stat-info">
+              <span class="modal-stat-label">TIME REMAINING</span>
+              <span class="modal-stat-val val-pink">00:00</span>
+            </div>
+          </div>
+
+          <div class="modal-stat-divider"></div>
+
+          <button type="button" id="btnTimeoutRetry" class="modal-stat-half modal-stat-btn" title="Click to Restart Lab">
+            <div class="circle-badge badge-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                <polyline points="3 3 3 8 8 8"/>
+              </svg>
+            </div>
+            <div class="modal-stat-info">
+              <span class="modal-stat-label">STATUS</span>
+              <span class="modal-stat-val val-white">Time's Up</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="modal-motivate">
+          <span></span>
+          <p>Don't give up! You can do it!</p>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 2: Success! (Screenshot 13) -->
+    <div id="successModal" class="modal-overlay modal-blur hidden" role="dialog" aria-modal="true" aria-labelledby="successHeading">
+      <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+      <div class="result-card success-card">
+        <img src="assets/images/modal-trophy.svg" alt="Trophy" class="modal-hero-icon trophy-icon" id="btnSuccessReplay" title="Click to Play Again">
+
+        <div class="success-pill">
+          <svg class="success-pill-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="8.5 12.5 11 15 15.5 9.5"/>
+          </svg>
+          <span>LAB SUCCESSFULLY COMPLETED</span>
+          <button type="button" id="btnSuccessSpeak" class="success-pill-audio" aria-label="Play Success Audio" title="Play Success Audio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+          </button>
+        </div>
+
+        <h2 id="successHeading" class="modal-heading">Success!</h2>
+        <p class="modal-desc success-desc">You completed this lab.</p>
+
+        <div class="modal-stat-panel success-panel">
+          <div class="modal-stat-col">
+            <span class="modal-stat-label">
+              <svg class="inline-icon star-gold" viewBox="0 0 24 24" fill="#f5b91a">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              SCORE
+            </span>
+            <span id="finalScore" class="success-stat-num">100</span>
+          </div>
+
+          <div class="modal-stat-divider"></div>
+
+          <div class="modal-stat-col">
+            <span class="modal-stat-label">
+              <svg class="inline-icon clock-blue" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.2">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15 14"/>
+              </svg>
+              TIMING
+            </span>
+            <span id="finalTiming" class="success-stat-num">00:00</span>
+          </div>
+        </div>
+
+        <button type="button" id="btnGoLevel2" class="next-level-btn">Continue to Level 2 &#8594;</button>
+      </div>
+    </div>
+
+    <!-- MODAL 3: Help / Instructions -->
+    <div id="helpModal" class="modal-overlay modal-blur hidden" role="dialog" aria-modal="true" aria-labelledby="helpHeading">
+      <div class="result-card help-card">
+        <h2 id="helpHeading" class="modal-heading">How to Play</h2>
+        <p class="modal-desc">
+          Read the <strong>IF</strong> condition shown on the monitor screen. Drag or click the matching <strong>THEN</strong> action card on the right to complete the robot's logic rule before the 05:00 timer runs out!
+        </p>
+        <p class="modal-desc help-note">
+          Wrong choices deduct 5 points. Complete all 6 levels to finish the lab!
+        </p>
+        <button type="button" id="btnCloseHelp" class="help-close-btn">Got It</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: Level 2 - Robot Picture Puzzle (10 Pieces) -->
+  <section id="level2View" class="view view-level2" aria-label="Level 2 Robot Picture Puzzle">
+    <header class="game-header">
+      <div class="header-left" id="btnL2Home" role="button" tabindex="0" title="Return to Lab Card">
+        <img src="assets/images/logo-tools.svg" alt="Tarcin Robotics Logo" class="header-logo">
+        <span class="header-title">Level 2: Robot Puzzle</span>
+      </div>
+
+      <div class="header-stats">
+        <div class="stat-box" aria-label="Game Score">
+          <span class="stat-label">SCORE</span>
+          <div class="stat-value">
+            <svg class="stat-icon stat-star" viewBox="0 0 24 24" fill="#f5b91a" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span id="l2ScoreDisplay">100</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="btnL2Sound" class="icon-btn" aria-label="Toggle Sound" title="Toggle Sound">
+          <svg id="l2IconSoundOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+          <svg id="l2IconSoundOff" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
+        </button>
+
+        <button type="button" id="btnL2Reset" class="icon-btn" aria-label="Reset Puzzle" title="Reset Puzzle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+            <polyline points="3 3 3 8 8 8"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="l2-stage">
+      <div class="l2-container">
+        <!-- Progress Bar -->
+        <div class="l2-progress-wrap">
+          <div class="l2-progress-header">
+            <span class="l2-progress-title">Drag and drop all 10 pieces to assemble the robot</span>
+            <span id="l2ProgressText" class="l2-progress-count">0 / 10 Pieces</span>
+          </div>
+          <div class="l2-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="l2ProgressBar" class="l2-progress-fill"></div>
+          </div>
+        </div>
+
+        <!-- Puzzle Workspace: Board + Pieces Tray -->
+        <div class="l2-workspace">
+          <div class="l2-board-card">
+            <div id="puzzleBoard" class="puzzle-board" aria-label="Robot Puzzle Board">
+              <!-- 10 slots generated by script.js -->
+            </div>
+            <img id="completedRobotImg" src="assets/images/puzzle-robot.svg" alt="Completed Robot Image" class="completed-robot-img hidden">
+          </div>
+
+          <div class="l2-tray-card">
+            <h3 class="l2-tray-title">Puzzle Pieces</h3>
+            <div id="puzzleTray" class="puzzle-tray" aria-label="Draggable Puzzle Pieces">
+              <!-- 10 shuffled pieces generated by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Level 2 Completion Modal -->
+    <div id="l2SuccessModal" class="modal-overlay modal-blur hidden" role="dialog" aria-modal="true" aria-labelledby="l2SuccessHeading">
+      <div id="l2ConfettiLayer" class="confetti-layer" aria-hidden="true"></div>
+      <div class="result-card l2-success-card">
+        <img src="assets/images/badge-level2.svg" alt="Robotics Builder Achievement Badge" class="l2-badge-img">
+
+        <div class="success-pill">
+          <svg class="success-pill-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="8.5 12.5 11 15 15.5 9.5"/>
+          </svg>
+          <span>BADGE UNLOCKED: ROBOTICS BUILDER</span>
+        </div>
+
+        <h2 id="l2SuccessHeading" class="modal-heading">Congratulations!</h2>
+        <p class="modal-desc l2-success-desc">You assembled the complete robot picture!</p>
+
+        <div class="l2-completed-preview">
+          <img src="assets/images/puzzle-robot.svg" alt="Completed Robot">
+        </div>
+
+        <div class="modal-stat-panel success-panel l2-stats-panel">
+          <div class="modal-stat-col">
+            <span class="modal-stat-label">
+              <svg class="inline-icon star-gold" viewBox="0 0 24 24" fill="#f5b91a">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              TOTAL SCORE
+            </span>
+            <span id="l2FinalScore" class="success-stat-num">200</span>
+          </div>
+
+          <div class="modal-stat-divider"></div>
+
+          <div class="modal-stat-col">
+            <span class="modal-stat-label">PROGRESS</span>
+            <span class="success-stat-num">100%</span>
+          </div>
+        </div>
+
+        <button type="button" id="btnPlayAgain" class="play-again-btn">Play Again</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

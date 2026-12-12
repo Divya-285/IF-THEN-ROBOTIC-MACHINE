@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 60" fill="none">
+  <text x="27" y="38" fill="#fb923c" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="22" text-anchor="middle">ab</text>
+  <!-- Red Down Arrow -->
+  <rect x="47" y="18" width="5" height="14" rx="2" fill="#ef4444"/>
+  <polygon points="49.5,42 41,30 58,30" fill="#ef4444"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130" fill="none">
+  <defs>
+    <radialGradient id="bulbWrong" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fca5a5"/>
+      <stop offset="55%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <!-- Red Alert Antenna Glow & Bulb -->
+  <circle cx="60" cy="14" r="14" fill="url(#bulbWrong)" opacity="0.85"/>
+  <rect x="58" y="18" width="4" height="10" rx="2" fill="#94a3b8"/>
+  <circle cx="60" cy="14" r="5.5" fill="#fca5a5" stroke="#ef4444" stroke-width="1.8"/>
+  <!-- Ears -->
+  <rect x="23" y="38" width="8" height="18" rx="4" fill="url(#metal)"/>
+  <rect x="89" y="38" width="8" height="18" rx="4" fill="url(#metal)"/>
+  <!-- Head -->
+  <rect x="29" y="27" width="62" height="40" rx="14" fill="url(#blueBody)" stroke="#60a5fa" stroke-width="1.5"/>
+  <!-- Visor -->
+  <rect x="35" y="34" width="50" height="26" rx="8" fill="#091322" stroke="#1e3a5f" stroke-width="1.5"/>
+  <!-- Wide Cyan Eyes (as seen on Page 6) -->
+  <circle cx="48" cy="47" r="5.5" fill="#38bdf8"/>
+  <circle cx="72" cy="47" r="5.5" fill="#38bdf8"/>
+  <circle cx="46.5" cy="45" r="1.8" fill="#e0f2fe"/>
+  <circle cx="70.5" cy="45" r="1.8" fill="#e0f2fe"/>
+  <!-- Neck -->
+  <rect x="49" y="67" width="22" height="6" rx="2" fill="#64748b"/>
+  <!-- Arms -->
+  <path d="M35 76 C22 77 18 88 20 97" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="20" cy="99" r="5.5" fill="#1e3a8a" stroke="#93c5fd" stroke-width="1.5"/>
+  <path d="M85 76 C98 77 102 88 100 97" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="99" r="5.5" fill="#1e3a8a" stroke="#93c5fd" stroke-width="1.5"/>
+  <!-- Torso -->
+  <rect x="34" y="72" width="52" height="36" rx="13" fill="url(#blueBody)" stroke="#60a5fa" stroke-width="1.5"/>
+  <!-- Chest Panel -->
+  <rect x="44" y="81" width="32" height="18" rx="5" fill="#0c192c" stroke="#334155" stroke-width="1.5"/>
+  <rect x="49" y="87" width="22" height="6" rx="3" fill="#f87171"/>
+  <!-- Legs / Feet -->
+  <rect x="41" y="107" width="12" height="10" rx="3" fill="#475569"/>
+  <rect x="67" y="107" width="12" height="10" rx="3" fill="#475569"/>
+  <ellipse cx="46" cy="119" rx="11" ry="6" fill="url(#metal)" stroke="#64748b" stroke-width="1.2"/>
+  <ellipse cx="74" cy="119" rx="11" ry="6" fill="url(#metal)" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="46" cy="119" r="3" fill="#334155"/>
+  <circle cx="74" cy="119" r="3" fill="#334155"/>
+</svg>

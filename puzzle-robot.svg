@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" fill="none">
+  <defs>
+    <linearGradient id="labWall" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="75%" stop-color="#17233d"/>
+      <stop offset="100%" stop-color="#0a101f"/>
+    </linearGradient>
+    <linearGradient id="robotArmor" x1="180" y1="50" x2="320" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Lab Scene (distinct landmarks across all 5x2 tiles) -->
+  <rect width="500" height="260" fill="url(#labWall)"/>
+
+  <!-- Top-Left (Col 0, Row 0): Tarcin Monitor Chart -->
+  <rect x="18" y="18" width="76" height="54" rx="8" fill="#07101f" stroke="#38bdf8" stroke-width="2.5"/>
+  <path d="M28 56 L42 40 L54 48 L82 28" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="82" cy="28" r="4" fill="#fde047"/>
+
+  <!-- Bottom-Left (Col 0, Row 1): Charging Station & Cable -->
+  <rect x="24" y="160" width="54" height="68" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <polygon points="54,174 42,194 52,194 46,212 62,190 52,190" fill="#facc15"/>
+  <path d="M78 196 H124" stroke="#38bdf8" stroke-width="4" stroke-dasharray="6 4"/>
+
+  <!-- Top-Right (Col 4, Row 0): Solar / Radar Dish & Gear -->
+  <circle cx="445" cy="52" r="28" fill="#1e293b" stroke="#f59e0b" stroke-width="4" stroke-dasharray="8 5"/>
+  <circle cx="445" cy="52" r="11" fill="#f59e0b"/>
+  <circle cx="404" cy="34" r="6" fill="#22d3ee"/>
+
+  <!-- Bottom-Right (Col 4, Row 1): Crate & Laser Beacon -->
+  <rect x="414" y="164" width="64" height="58" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="2.5"/>
+  <circle cx="446" cy="193" r="16" fill="#7c3aed"/>
+  <circle cx="446" cy="193" r="7" fill="#22d3ee"/>
+
+  <!-- Lab Floor -->
+  <rect x="0" y="222" width="500" height="38" fill="#060b16"/>
+  <line x1="0" y1="222" x2="500" y2="222" stroke="#38bdf8" stroke-width="3"/>
+
+  <!-- Center-Top (Col 2, Row 0): Robot Antenna + Head -->
+  <rect x="245" y="24" width="10" height="18" rx="4" fill="#94a3b8"/>
+  <circle cx="250" cy="18" r="9" fill="#fde047" stroke="#f59e0b" stroke-width="3"/>
+
+  <!-- Ear Pads -->
+  <rect x="184" y="60" width="14" height="32" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="302" y="60" width="14" height="32" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Robot Head -->
+  <rect x="196" y="40" width="108" height="72" rx="20" fill="url(#robotArmor)" stroke="#93c5fd" stroke-width="3"/>
+  <rect x="208" y="54" width="84" height="44" rx="12" fill="#07101f" stroke="#1e3a8a" stroke-width="2.5"/>
+  <!-- Glowing Happy Cyan Eyes & Smile -->
+  <path d="M222 76 C222 66 238 66 238 76" stroke="#22d3ee" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M262 76 C262 66 278 66 278 76" stroke="#22d3ee" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M238 86 C244 92 256 92 262 86" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Col 1, Row 0 & 1: Left Robotic Arm (Waving up) -->
+  <path d="M196 136 C160 132 138 106 132 80" stroke="#cbd5e1" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="132" cy="76" r="13" fill="#f59e0b" stroke="#fde047" stroke-width="2.5"/>
+  <path d="M122 62 L132 76 L144 62" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Col 3, Row 0 & 1: Right Robotic Arm (Holding Tool) -->
+  <path d="M304 136 C340 138 358 158 362 184" stroke="#cbd5e1" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="362" cy="186" r="13" fill="#f59e0b" stroke="#fde047" stroke-width="2.5"/>
+  <rect x="357" y="138" width="10" height="44" rx="4" fill="#94a3b8"/>
+  <circle cx="362" cy="136" r="10" fill="#e2e8f0"/>
+
+  <!-- Center-Bottom (Col 2, Row 1): Robot Torso & Wheels -->
+  <rect x="234" y="112" width="32" height="12" rx="4" fill="#64748b"/>
+  <rect x="196" y="122" width="108" height="72" rx="18" fill="url(#robotArmor)" stroke="#93c5fd" stroke-width="3"/>
+  <!-- Chest Display -->
+  <rect x="212" y="136" width="76" height="44" rx="10" fill="#07101f" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="232" cy="158" r="11" fill="#ef4444" stroke="#fca5a5" stroke-width="2"/>
+  <rect x="252" y="145" width="24" height="7" rx="3.5" fill="#4ade80"/>
+  <rect x="252" y="156" width="24" height="7" rx="3.5" fill="#38bdf8"/>
+  <rect x="252" y="167" width="16" height="7" rx="3.5" fill="#facc15"/>
+
+  <!-- Legs & Boots -->
+  <rect x="212" y="194" width="18" height="24" rx="5" fill="#475569"/>
+  <rect x="270" y="194" width="18" height="24" rx="5" fill="#475569"/>
+  <rect x="200" y="212" width="40" height="18" rx="9" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="260" y="212" width="40" height="18" rx="9" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+</svg>

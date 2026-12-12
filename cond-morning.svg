@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <clipPath id="skyClip">
+      <circle cx="40" cy="40" r="28"/>
+    </clipPath>
+  </defs>
+  <!-- Soft pink sky circle -->
+  <circle cx="40" cy="40" r="28" fill="#e5a9d6"/>
+  <g clip-path="url(#skyClip)">
+    <!-- Rising Sun -->
+    <circle cx="40" cy="46" r="13" fill="#facc15"/>
+    <!-- Rolling green hills -->
+    <path d="M8 52 Q24 42 42 50 T72 48 L72 72 L8 72 Z" fill="#22c55e"/>
+    <path d="M10 58 Q30 48 54 57 T74 55 L74 72 L10 72 Z" fill="#16a34a"/>
+  </g>
+</svg>
